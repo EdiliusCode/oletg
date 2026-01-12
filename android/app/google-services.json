@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202607408254",
+    "project_id": "oletogo",
+    "storage_bucket": "oletogo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202607408254:android:1d01a791bd36e905e9942f",
+        "android_client_info": {
+          "package_name": "com.oletg.tg.ole_tg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg93nvlwgq75rIECBgDTQSD5nYuSUsUco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
